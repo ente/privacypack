@@ -14,6 +14,7 @@
                 { "id": "proton_mail", "name": "Proton Mail" },
                 { "id": "forwardemail_net", "name": "Forward Email" },
                 { "id": "tuta_mail", "name": "Tuta Mail" },
+                { "id": "thunderbird", "name": "Thunderbird" },
                 { "id": "posteo", "name": "Posteo" },
                 { "id": "migadu", "name": "Migadu" },
                 { "id": "startmail", "name": "StartMail" },

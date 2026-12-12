@@ -161,6 +161,7 @@
             ],
             "private_alternatives": [
                 { "id": "mailbox", "name": "mailbox.org" },
+                { "id": "owncloud", "name": "ownCloud" },
                 { "id": "nextcloud", "name": "Nextcloud" },
                 { "id": "proton_drive", "name": "Proton Drive" },
                 { "id": "tuta_drive", "name": "Tuta Drive" },

@@ -19,7 +19,8 @@
                 { "id": "startmail", "name": "StartMail" },
                 { "id": "runbox", "name": "Runbox" },
                 { "id": "disroot_webmail", "name": "Disroot webmail" },
-                { "id": "murena_workspace", "name": "Murena Email" }
+                { "id": "murena_workspace", "name": "Murena Email" },
+                { "id": "fastmail", "name": "Fastmail" }
             ]
         },
         {
@@ -64,7 +65,8 @@
                 { "id": "searxng", "name": "SearXNG" },
                 { "id": "mojeek", "name": "Mojeek" },
                 { "id": "qwant", "name": "Qwant" },
-                { "id": "murena_find", "name": "Murena Find" }
+                { "id": "murena_find", "name": "Murena Find" },
+                { "id": "ecosia", "name": "Ecosia" }
             ]
         },
         {
@@ -492,7 +494,8 @@
                 { "id": "adguard", "name": "AdGuard DNS" },
                 { "id": "quad9", "name": "Quad9 DNS" },
                 { "id": "mullvad_dns", "name": "Mullvad DNS" },
-                { "id": "opennic", "name": "OpenNIC" }
+                { "id": "opennic", "name": "OpenNIC" },
+                { "id": "technitium", "name": "Technitium" }
             ]
         },
         {

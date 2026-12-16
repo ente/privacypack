@@ -353,7 +353,8 @@
             "mainstream_apps": [
                 { "id": "google_maps", "name": "Google Maps" },
                 { "id": "apple_maps", "name": "Apple Maps" },
-                { "id": "waze", "name": "Waze" }
+                { "id": "waze", "name": "Waze" },
+                { "id": "mappls", "name": "Mappls (MapMyIndia)" }
             ],
             "private_alternatives": [
                 { "id": "comaps", "name": "CoMaps" },
@@ -422,7 +423,7 @@
                 { "id": "nostr", "name": "Nostr" },
                 { "id": "lemmy", "name": "Lemmy" },
                 { "id": "peertube", "name": "PeerTube" },
-                { "id": "bluesky", "name": "Bluesky"}
+                { "id": "bluesky", "name": "Bluesky" }
             ]
         },
         {
@@ -452,7 +453,9 @@
                 { "id": "apple_pay", "name": "Apple Pay" },
                 { "id": "google_pay", "name": "Google Pay" },
                 { "id": "samsung_wallet", "name": "Samsung Wallet" },
-                { "id": "amazon_pay", "name": "Amazon Pay" }
+                { "id": "amazon_pay", "name": "Amazon Pay" },
+                { "id": "phonepe", "name": "PhonePe" },
+                { "id": "paytm", "name": "Paytm" }
             ],
             "private_alternatives": [
                 { "id": "cash", "name": "Cash" },
@@ -553,7 +556,8 @@
                 { "id": "newpipe", "name": "NewPipe" },
                 { "id": "grayjay", "name": "Grayjay" },
                 { "id": "stremio", "name": "Stremio" },
-                { "id": "libretube", "name": "LibreTube" }
+                { "id": "libretube", "name": "LibreTube" },
+                { "id": "kodi", "name": "Kodi" }
             ]
         },
         {
@@ -607,6 +611,104 @@
                 { "id": "heliboard", "name": "HeliBoard" },
                 { "id": "florisboard", "name": "FlorisBoard" },
                 { "id": "apple_keyboard", "name": "Apple Keyboard" }
+            ]
+        },
+        {
+            "name": "Tasks",
+            "order": 30,
+            "mainstream_apps": [
+                { "id": "todoist", "name": "Todoist" },
+                { "id": "anydo", "name": "Any.do" },
+                { "id": "ticktick", "name": "TickTick" },
+                { "id": "superlist", "name": "Superlist" },
+                { "id": "trello", "name": "Trello" },
+                { "id": "asana", "name": "Asana" },
+                { "id": "monday_com", "name": "Monday.com" },
+                { "id": "clickup", "name": "ClickUp" }
+            ],
+            "private_alternatives": [
+                { "id": "super_productivity", "name": "Super Productivity" },
+                { "id": "open_todo", "name": "OpenToDo" },
+                { "id": "vikunja", "name": "Vikunja" },
+                { "id": "tasks_org", "name": "Tasks.org" },
+                { "id": "taskito", "name": "Taskito" },
+                { "id": "nextcloud_tasks", "name": "Nextcloud Tasks" }
+            ]
+        },
+        {
+            "name": "Music",
+            "order": 31,
+            "mainstream_apps": [
+                { "id": "spotify", "name": "Spotify" },
+                { "id": "youtube_music", "name": "YouTube Music" },
+                { "id": "apple_music", "name": "Apple Music" },
+                { "id": "jiosaavn", "name": "JioSaavn" },
+                { "id": "gaana", "name": "Gaana" },
+                { "id": "amazon_music", "name": "Amazon Music" },
+                { "id": "deezer", "name": "Deezer" },
+                { "id": "tidal", "name": "Tidal" }
+            ],
+            "private_alternatives": [
+                { "id": "navidrome", "name": "Navidrome" },
+                { "id": "jellyfin", "name": "Jellyfin" },
+                { "id": "kodi", "name": "Kodi" },
+                { "id": "music_assistant", "name": "Music Assistant (Home Assistant)" },
+                { "id": "soundbound", "name": "Soundbound" }
+            ]
+        },
+        {
+            "name": "AI Agents",
+            "order": 32,
+            "mainstream_apps": [
+                { "id": "meta_ai", "name": "Meta Muse" },
+                { "id": "chatgpt", "name": "ChatGPT Dots" },
+                { "id": "claude", "name": "Claude Duet" },
+                { "id": "google_gemini", "name": "Gemini Spark" },
+                { "id": "grok", "name": "Grok Bot" }
+            ],
+            "private_alternatives": [
+                { "id": "openclaw", "name": "OpenClaw" },
+                { "id": "hermes", "name": "Hermes" },
+                { "id": "n8n", "name": "n8n" }
+            ]
+        },
+        {
+            "name": "Workspace",
+            "order": 33,
+            "mainstream_apps": [
+                { "id": "notion", "name": "Notion" }
+            ],
+            "private_alternatives": [
+                { "id": "affine", "name": "AFFiNE" },
+                { "id": "appflowy", "name": "AppFlowy" },
+                { "id": "anytype", "name": "Anytype" },
+                { "id": "logseq", "name": "Logseq" }
+            ]
+        },
+        {
+            "name": "Bookmarks",
+            "order": 34,
+            "mainstream_apps": [
+                { "id": "raindrop", "name": "Raindrop.io" },
+                { "id": "instapaper", "name": "Instapaper" }
+            ],
+            "private_alternatives": [
+                { "id": "karakeep", "name": "Karakeep" },
+                { "id": "linkwarden", "name": "Linkwarden" }
+            ]
+        },
+        {
+            "name": "Home Server OS",
+            "order": 35,
+            "mainstream_apps": [
+                { "id": "hexos", "name": "HexOS" },
+                { "id": "zimaos", "name": "ZimaOS" },
+                { "id": "homedock_os", "name": "Homedock OS" },
+                { "id": "unraid", "name": "Unraid OS" }
+            ],
+            "private_alternatives": [
+                { "id": "umbrel", "name": "Umbrel OS" },
+                { "id": "casaos", "name": "CasaOS" }
             ]
         }
     ]

@@ -95,6 +95,12 @@ When adding a new app, please ensure the logo meets these specifications:
 
 After adding or changing images in `public/`, run `npm run assets:generate` to refresh `lib/asset-versions.json`, which gives each image a content-versioned URL, then run `npm run check`. The build fails while the manifest is stale. Catalog validation fully decodes each JPEG to detect corrupt or incomplete files.
 
+### Generated app logos
+
+New catalog logos are generated as 200×200 JPEGs from genuine brand/app artwork bundled in `scripts/logo-sources.json` or downloaded from the source URL recorded there. The generator deliberately has no initials, monogram, or generic-placeholder fallback: if a catalog entry has no verified logo source, generation fails instead of inventing a mark.
+
+Sources include [logos-apps](https://github.com/ln-dev7/logos-apps) for its SVG app/brand artwork, official project assets from [Any.do](https://github.com/anydo/anydo-antigravity-plugin), [OpenTodo](https://github.com/OpenTodoApp/OpenTodo), and [Tasks.org](https://github.com/tasks/tasks), plus brand assets from the respective official sites for Mappls, Superlist, Taskito, JioSaavn and Soundbound, and the Gaana logo from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gaana%27s_logo.svg). Logos and trademarks remain the property of their respective owners; the source repository's code license does not grant rights to the included brand marks. Run `npm run logos:generate` to create missing JPEGs. The `predev`, `prebuild`, and `precheck` hooks generate the logos and refresh the asset-version manifest automatically.
+
 ## About
 
 PrivacyPack is created and maintained by [Ente](https://ente.io), the makers of Ente Photos and Ente Auth.

@@ -14,7 +14,11 @@
 		"test:unit": "node --test tests/infra-unit.mjs tests/pack-unit.mjs tests/fit-name-unit.mjs tests/catalog-validation.mjs tests/picker-state-unit.mjs",
 		"test:e2e": "node scripts/run-e2e.mjs",
 		"test:e2e:dev": "node scripts/run-e2e.mjs --dev",
-		"check": "npm run assets:check && npm run catalog:validate && npm run test:unit && npm run typecheck && npm run lint && npm run build && npm run test:e2e"
+		"check": "npm run assets:check && npm run catalog:validate && npm run test:unit && npm run typecheck && npm run lint && npm run build && npm run test:e2e",
+		"logos:generate": "node scripts/generate-app-logos.mjs",
+		"predev": "npm run logos:generate && npm run assets:generate",
+		"prebuild": "npm run logos:generate && npm run assets:generate",
+		"precheck": "npm run logos:generate && npm run assets:generate"
 	},
 	"dependencies": {
 		"@radix-ui/react-dropdown-menu": "^2.1.25",
